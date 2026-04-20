@@ -1,0 +1,21 @@
+[ExtractDialog]
+1745x982 screen: Height=895
+1745x982 screen: Width=917
+2 screens: Height=896
+2 screens: Width=917
+DirHistory[$e]=$HOME/Pictures/Cyprus is not for beginners/,$HOME/EthicalHacking/Reconnaissance ⁄ Footrpinting/
+
+[General]
+LockPanels=false
+Version=202
+ViewPropsTimestamp=2025,4,28,23,43,16.787
+
+[IconsMode]
+PreviewSize=128
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled

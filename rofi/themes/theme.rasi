@@ -1,0 +1,130 @@
+/*
+ * ROFI Blue Purple theme
+ */
+
+* {
+    /* Colors */
+    background:     #1a1b26;
+    background-alt: #24283b;
+    foreground:     #c0caf5;
+    selected:       #7aa2f7;
+    active:         #9d7cd8;
+    urgent:         #f7768e;
+    
+    /* General */
+    font:           "JetBrainsMono Nerd Font 12";
+    background-color: @background;
+    text-color:     @foreground;
+}
+
+window {
+    transparency:   "real";
+    background-color: @background;
+    text-color:     @foreground;
+    border:         3px;
+    border-color:   @active;
+    border-radius:  12px;
+    width:          40%;
+    padding:        30px;
+}
+
+prompt {
+    enabled:        true;
+    padding:        12px;
+    background-color: @background-alt;
+    text-color:     @foreground;
+    border-radius:  10px;
+}
+
+entry {
+    background-color: @background-alt;
+    text-color:     @foreground;
+    placeholder-color: @foreground;
+    expand:         true;
+    horizontal-align: 0;
+    placeholder:    "Search...";
+    blink:          true;
+    border-radius:  10px;
+    padding:        12px;
+}
+
+inputbar {
+    children:       [ prompt, entry ];
+    background-color: @background;
+    text-color:     @foreground;
+    expand:         false;
+    border-radius:  10px;
+    margin:         0px 0px 20px 0px;
+    padding:        0px;
+}
+
+listview {
+    background-color: @background;
+    padding:        10px;
+    columns:        1;
+    lines:          8;
+    spacing:        6px;
+    cycle:          true;
+    dynamic:        true;
+    layout:         vertical;
+    border-radius:  10px;
+}
+
+mainbox {
+    background-color: @background;
+    border-radius:  10px;
+    children:       [ inputbar, listview ];
+}
+
+element {
+    background-color: @background;
+    text-color:     @foreground;
+    orientation:    horizontal;
+    border-radius:  10px;
+    padding:        12px;
+}
+
+element-icon {
+    background-color: transparent;
+    text-color:     inherit;
+    size:           24px;
+    padding:        0px 10px 0px 0px;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:     inherit;
+    expand:         true;
+    horizontal-align: 0;
+    vertical-align: 0.5;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    background-color: @urgent;
+    text-color:     @foreground;
+    border-radius:  10px;
+}
+
+element normal.active,
+element alternate.active {
+    background-color: @active;
+    text-color:     @background;
+    border-radius:  10px;
+}
+
+element selected {
+    background-color: @selected;
+    text-color:     @background;
+    border-radius:  10px;
+}
+
+element selected.urgent {
+    background-color: @urgent;
+    text-color:     @background;
+}
+
+element selected.active {
+    background-color: @selected;
+    color:          @background;
+}

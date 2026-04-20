@@ -1,0 +1,6 @@
+[General]
+theme=Fluent-purpleDark
+
+[Applications]
+Default=VisualStudioCode, Firefox
+Sweet=gwenview

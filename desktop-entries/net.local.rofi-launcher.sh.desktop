@@ -1,0 +1,7 @@
+[Desktop Entry]
+Exec=/home/brihy/bin/rofi-launcher.sh
+Name=rofi-launcher
+NoDisplay=true
+StartupNotify=false
+Type=Application
+X-KDE-GlobalAccel-CommandShortcut=true

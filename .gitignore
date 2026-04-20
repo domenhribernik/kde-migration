@@ -1,0 +1,4 @@
+# Ignore large binary caches
+*.cache
+*.log
+*.tmp
